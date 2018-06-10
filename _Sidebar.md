@@ -7,4 +7,4 @@
 - [Make](https://github.com/flemay/three-musketeers/wiki/Make) guidelines
 - [Docker](https://github.com/flemay/three-musketeers/wiki/Docker) tips
 - [Compose](https://github.com/flemay/three-musketeers/wiki/Compose) tips
-- [Pipelines with GitLab](https://github.com/flemay/three-musketeers/wiki/Pipelines-GitLab) describes how the 3 Musketeers is being used with GitLab
+- [Pipelines with GitLab](https://github.com/flemay/three-musketeers/wiki/Pipelines-GitLab) describes how to use the 3 Musketeers with GitLab
