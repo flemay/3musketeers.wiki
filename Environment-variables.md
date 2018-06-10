@@ -1,5 +1,3 @@
-# Environment variables
-
 Development following [the twelve-factor app](https://12factor.net) use the [environment variables to configure](https://12factor.net/config) their application.
 
 Often there are many environment variables and having them in a `.env` file becomes handy. Docker and Compose do use [environment variables file](https://docs.docker.com/compose/env-file/) to pass the variables to the containers.

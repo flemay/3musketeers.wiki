@@ -1,5 +1,3 @@
-# Make
-
 > Most of the code snippets are taken from the [Lambda Go Serverless](https://github.com/flemay/cookiecutter-musketeers-lambda-go-serverless) example.
 
 ## Useful Makefile variables

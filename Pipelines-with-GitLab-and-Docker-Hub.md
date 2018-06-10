@@ -1,5 +1,3 @@
-# Pipeline with GitLab and Docker Hub
-
 The 3 Musketeers can be applied easily with GitLab. Thanks for their Docker support.
 
 ## Important settings to know

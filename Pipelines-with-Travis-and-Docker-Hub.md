@@ -1,5 +1,3 @@
-# Pipeline with Travis CI and Docker Hub
-
 The 3 Musketeers can be applied easily with Travis CI. Thanks for their Docker and Compose support.
 
 ## Important settings to know

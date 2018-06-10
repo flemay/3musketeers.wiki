@@ -9,5 +9,5 @@
   - [Docker](https://github.com/flemay/three-musketeers/wiki/Docker)
   - [Compose](https://github.com/flemay/three-musketeers/wiki/Compose)
 - [Examples](https://github.com/flemay/three-musketeers/wiki/Examples)
-  - [Pipelines with GitLab](https://github.com/flemay/three-musketeers/wiki/Pipelines-GitLab)
-  - [Pipelines with Travis CI](https://github.com/flemay/three-musketeers/wiki/Pipelines-Travis)
+  - [Pipelines with GitLab](https://github.com/flemay/three-musketeers/wiki/Pipelines-with-GitLab-and-Docker-Hub)
+  - [Pipelines with Travis CI](https://github.com/flemay/three-musketeers/wiki/Pipelines-with-Travis-and-Docker-Hub)

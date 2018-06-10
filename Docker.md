@@ -1,5 +1,3 @@
-# Docker
-
 ## Image size
 
 Usually bigger images for development has `make` out of the box. However, sometimes you may want to have smaller images because it is faster to download and start. For instance, node stretch is a lot bigger than node alpine.
