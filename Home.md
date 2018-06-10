@@ -59,7 +59,7 @@ These are the prerequisites for a project that follows the 3 Musketeers:
 
 <br/>
 
-Find out more on [Medium](https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17), in the [Docs](https://github.com/flemay/three-musketeers/wiki), and with [Examples](https://github.com/flemay/three-musketeers/wiki/Examples)
+Find out more on [Medium](https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17), in the [Docs](https://github.com/flemay/three-musketeers/wiki), and with [Examples](https://github.com/flemay/three-musketeers/wiki/Examples).
 
 <br/>
 
