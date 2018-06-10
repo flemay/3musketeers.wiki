@@ -16,7 +16,6 @@
   - [Lambda Go Serverless](https://gitlab.com/flemay/cookiecutter-musketeers-lambda-go-serverless) >
   - [Go command line application](https://gitlab.com/flemay/cookiecutter-musketeers-go) >
 
-<br/>
 
 <sub>_links with **>** are external_</sub>
 
