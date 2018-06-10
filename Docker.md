@@ -58,33 +58,4 @@ $ docker run --rm golang:alpine echo Hello World
 $ docker run --rm -v $ENV:/opt/app -w /opt/app golang:alpine ./path/to/script.sh
 ```
 
-An alternative to using multiple script files is to have just one with the _target functions.
-
-```sh
-# scripts/make.sh
-#!/usr/bin/env sh
-
-_test(){
-  echo "_test"
-}
-
-_clean(){
-  echo "_clean"
-}
-
-for target in "$@"
-do
-  case "$target" in
-    (_test)
-      _test
-      ;;
-    (_clean)
-      _clean
-      ;;
-    (*)
-      echo "Usage: $0 {_clean|_test}"
-      exit 2
-      ;;
-  esac
-done
-```
+An alternative to using multiple script files is to have just [one with the _target functions](https://github.com/flemay/three-musketeers/wiki/Bash).
