@@ -1,6 +1,6 @@
 # Pipeline with GitLab and Docker Hub
 
-The 3 Musketeers can be applied easily with GitLab, thanks for their Docker support.
+The 3 Musketeers can be applied easily with GitLab. Thanks for their Docker support.
 
 ## Important settings to know
 
@@ -18,7 +18,7 @@ The 3 Musketeers can be applied easily with GitLab, thanks for their Docker supp
 
 [Docker CookieCutter](https://gitlab.com/flemay/docker-cookiecutter) is a docker image that contains CookieCutter. It uses GitLab pipeline to test and trigger Docker Hub Build.
 
-The file `.gitlab-ci.yml` defines the stages.
+The file `.gitlab-ci.yml` defines the stages:
 
 ```yml
 # flemay/musketeers image is being used to be able to call Compose, Make, curl. See https://github.com/flemay/docker-musketeers
