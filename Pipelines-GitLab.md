@@ -8,11 +8,11 @@ The 3 Musketeers can be applied easily with GitLab, thanks for their Docker supp
 
 - [Protected variables](https://gitlab.com/help/ci/variables/README#secret-variables)
 - [Pipelines visibility](https://gitlab.com/help/user/project/pipelines/settings#visibility-of-pipelines) should not be public because it has protected variables.
-- [Protected branches/tags](https://docs.gitlab.com/ee/user/project/protected_branches.html) must be used for protected variables to be passed to a pipeline
+- [Protected branches/tags](https://docs.gitlab.com/ee/user/project/protected_branches.html) must be used for passing protected variables to pipelines
 
 ### Docker Hub
 
-- As the build of the image will be triggered by GitLab pipeline, we do not want to let Docker Hub triggers the build on every push.
+- Example below uses Docker Hub to store images. As the build of the image will be triggered by GitLab pipeline, make sure to uncheck the "When active" box in [Docker Hub build settings](https://docs.docker.com/docker-hub/builds/#use-the-build-settings-page) so that it does not get triggered automatically on every push.
 
 ## Example - Docker CookieCutter
 
