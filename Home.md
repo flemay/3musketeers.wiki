@@ -57,17 +57,9 @@ These are the prerequisites for a project that follows the 3 Musketeers:
 
 > For Windows users, PowerShell is recommended and make can be installed with [scoop](https://github.com/lukesampson/scoop).
 
-## Examples
-
-🍪 The following [Cookiecutter](https://github.com/audreyr/cookiecutter) templates are showing the 3 Musketeers in action. The [Musketeers Docker image](https://github.com/flemay/docker-musketeers) can be used to generate them with the only need of Docker! 🐳
-
-- [Echo](https://gitlab.com/flemay/cookiecutter-musketeers-echo)
-- [Lambda Go Serverless](https://gitlab.com/flemay/cookiecutter-musketeers-lambda-go-serverless)
-- [Go command line application](https://gitlab.com/flemay/cookiecutter-musketeers-go)
-
 <br/>
 
-Find out more on [Medium](https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17) and in the [Docs](https://github.com/flemay/three-musketeers/wiki).
+Find out more on [Medium](https://amaysim.engineering/the-3-musketeers-how-make-docker-and-compose-enable-us-to-release-many-times-a-day-e92ca816ef17), in the [Docs](https://github.com/flemay/three-musketeers/wiki), and with [Examples](https://github.com/flemay/three-musketeers/wiki/Examples)
 
 <br/>
 
