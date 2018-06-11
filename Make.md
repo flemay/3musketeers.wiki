@@ -1,6 +1,31 @@
 > Most of the code snippets are taken from the [Lambda Go Serverless](https://github.com/flemay/cookiecutter-musketeers-lambda-go-serverless) example.
 
-## Useful Makefile variables
+## Syntax
+
+### Don't echo the command
+
+The symbol `@` tells Make to not echo the command prior execution. Useful when there are secrets at stake. [Docker Musketeers](https://github.com/flemay/docker-musketeers/blob/master/Makefile) is a good example where `@` is used. If omitted, `DOCKERHUB_TRIGGER_URL`, which has a token in the URL, would be printed out in the logs.
+
+```Makefile
+_triggerDockerHubBuildForTagLatest:
+  @curl -H "Content-Type: application/json" --data '{"docker_tag": "latest"}' -X POST $(DOCKERHUB_TRIGGER_URL)
+.PHONY: _triggerDockerHubBuildForTagLatest
+```
+
+### Continue on error
+
+The symbol `-` allows the execution to continue even if the command failed. [Docker Golang tag target](https://gitlab.com/flemay/docker-golang/blob/master/Makefile) illustrates it well where an existent tag can be re-tagged.
+
+```Makefile
+tag:
+  -git tag -d $(TAG)
+  -git push origin :refs/tags/$(TAG)
+  git tag $(TAG)
+  git push origin $(TAG)
+.PHONY: tag
+```
+
+## Variables
 
 ### Docker and Compose commands
 
