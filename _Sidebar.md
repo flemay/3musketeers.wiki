@@ -5,7 +5,7 @@
 - [Home](https://github.com/flemay/three-musketeers/wiki/Home)
 - Guidelines & Tips
   - [Environment variables](https://github.com/flemay/three-musketeers/wiki/Environment-variables)
-  - [Make](https://github.com/flemay/three-musketeers/wiki/Make)
+  - [Make](Make)
   - [Docker](https://github.com/flemay/three-musketeers/wiki/Docker)
   - [Compose](https://github.com/flemay/three-musketeers/wiki/Compose)
   - [Bash](https://github.com/flemay/three-musketeers/wiki/Bash)
