@@ -10,5 +10,5 @@
 
 If a CI supports Docker, Compose, Make or Docker in Docker (DinD), the 3 Musketeers can be applied.
 
-- [Pipelines with GitLab](https://github.com/flemay/three-musketeers/wiki/Pipelines-with-GitLab-and-Docker-Hub)
-- [Pipelines with Travis CI](https://github.com/flemay/three-musketeers/wiki/Pipelines-with-Travis-and-Docker-Hub)
+- [Pipelines with GitLab](Pipelines-with-GitLab-and-Docker-Hub)
+- [Pipelines with Travis CI](Pipelines-with-Travis-and-Docker-Hub)

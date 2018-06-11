@@ -58,4 +58,4 @@ $ docker run --rm golang:alpine echo Hello World
 $ docker run --rm -v $ENV:/opt/app -w /opt/app golang:alpine ./path/to/script.sh
 ```
 
-An alternative to using multiple script files is to have just [one with the _target functions](https://github.com/flemay/three-musketeers/wiki/Bash).
+An alternative to using multiple script files is to have just [one with the _target functions](Bash).
